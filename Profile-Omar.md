@@ -1,0 +1,3 @@
+# Profile - Omar [System Analyst/Coordinator]
+
+In this Assignment 2, I have been assigned to be a System Analyst/Coordinator which is having the tasks of analysing the system, modelling and designing the system and pushing out issues for the Developers which are **Daequan & Omari**. Documentations such as the Requirements that are needed for the website and different documents such as the Design aspect of it can be founded on the sidebar which has been made from both **System Analysts/Coordinators - Omar & Aglass**. 
