@@ -10,6 +10,7 @@ OOA is based on CSS Bootstrap, therefore it is revelant to understand the basics
 * [UI Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/UI-Diagram)
 * [Object Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Object-Diagram)
 * [Use Case Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Use-Case-Diagram)
+* [Test Plan](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Test-Plan)
 
 In the following sections there are more in-depth and detail of the scope of the website.
 
