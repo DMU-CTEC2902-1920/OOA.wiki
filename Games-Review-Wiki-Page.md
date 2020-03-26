@@ -9,6 +9,7 @@ Thank you for your time and we hope you enjoy using our website!
 OOA is based on CSS Bootstrap, therefore it is revelant to understand the basics on how to use the OOA Games Review Website. There is different designs that is provided to help you navigate through the website
 * [UI Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/UI-Diagram)
 * [Object Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Object-Diagram)
+* [Use Case Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Use-Case-Diagram)
 
 In the following sections there are more in-depth and detail of the scope of the website.
 
