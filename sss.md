@@ -1,1 +1,0 @@
-![](file:///C:/Users/aglas/OneDrive/Pictures/Git.png)
