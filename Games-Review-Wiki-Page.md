@@ -1,5 +1,3 @@
-
-![]((https://user-images.githubusercontent.com/59884759/77628555-1d657580-6f40-11ea-8d20-4bae7b35e1d8.png))
 Welcome to the OOA Games Review Wiki Page
 
 This is here to inform you on our OOA Games Review Website, which allows members of the online community that enjoy video games to be able to share their experiences on a platform with those that have similar interests. We have a number of pages on the website that let you create reviews and view a range of games reviews available to you, as well as edit and delete reviews that may not contain accurate information. 
