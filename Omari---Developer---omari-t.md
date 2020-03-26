@@ -1,0 +1,3 @@
+## Profile - Omari
+
+Omari the developer, In this assignment I have been assigned the role of Developer which is tasked with undertaking the role of developing the website and ensuring that the website is working as it should, Me and Daequan have added the ability to add, delete and edit your games review and it also shows you which games are rated highly before you look through the list of games that have been reviewed.
