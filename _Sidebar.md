@@ -6,5 +6,6 @@
 * [Use Case Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Use-Case-Diagram)
 * [Test Plan](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Test-Plan)
 * [Developer [Omari]](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Profile---Omari)
+* [Developer [Daequan]](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Profile---Daequan)
 * [System Analyst[Omar]](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Profile-Omar)  
 * [System Analyst[Aglass]](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Profile---Aglass-%5BSystem-Analyst-Coordinator%5D)
