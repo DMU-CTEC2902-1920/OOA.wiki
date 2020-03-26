@@ -14,4 +14,4 @@ In the following sections there are more in-depth and detail of the scope of the
 # Main Page
 
 ![](https://user-images.githubusercontent.com/59884759/77624310-8695ba80-6f39-11ea-820a-e06cc918623a.png)
-Here is the Main Page of OOA Games Review, with this page you are able to sign-in/register in-order to access most of the website. 
+Here is the Main Page of OOA Games Review, with this page you are able to sign-in/register in-order to access most of the website. By accessing more of the website there is a dropdown bar at the top called "**Games Review Website**" which you can **Add a Game Review** and **Contact** and send support tickets to the Support Team.
