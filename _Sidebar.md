@@ -2,4 +2,5 @@
 * [Installation](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Installation)
 * [Requirements](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Requirements)
 * [UI Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/UI-Diagram)
+* [Object Diagram](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Object-Diagram)
 * [Developer [Omari]](https://github.com/DMU-CTEC2902-1920/OOA/wiki/Profile---Omari)  
