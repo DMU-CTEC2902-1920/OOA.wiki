@@ -1,5 +1,7 @@
 # Requirements
 
+The website OOA Games Review has been developed with CSS Bootstrap to enable to be used with Desktop/Mobile and Tablets compatability.  
+
 The requirements for OOA Games Review Website is for the website to let users to review games of any genre, ****(Action,
 Action-adventure,
 Adventure,
@@ -20,4 +22,4 @@ Users can also reply to other users as a community in the OOA Games Review Websi
 
 ## Score System ## 
 
-With OOA Games Review Website in the website we also implemented a Score System (Out of ten) that allows users/guest to see the Leaderboards of all genres/filtered genres. 
+With OOA Games Review Website in the website we also implemented a Score System (Out of ten) that allows users/guest to see the Leaderboards of all genres/filtered genres. With their being most popular games and the least popular games ranking filter. You can also filter different genres with being the most popular genres and the least popular genres.
